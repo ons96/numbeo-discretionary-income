@@ -8,8 +8,9 @@
 // /quality-of-life/in/<slug> and /crime/in/<slug>. Cities with too little data
 // return a stub page with no "Index:" line and are skipped.
 
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import { get } from "./lib/http.mjs";
+import { writeJsonAtomic } from "./lib/store.mjs";
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 const GAP_MS = 1200;
@@ -107,8 +108,8 @@ async function main() {
   crime.count = crime.cities.length;
   quality.generatedAt = quality.generatedAt || new Date().toISOString();
   crime.generatedAt = crime.generatedAt || new Date().toISOString();
-  await writeFile("data/quality.json", JSON.stringify(quality, null, 2));
-  await writeFile("data/crime.json", JSON.stringify(crime, null, 2));
+  await writeJsonAtomic("data/quality.json", quality, 2);
+  await writeJsonAtomic("data/crime.json", crime, 2);
   log(`done: checked ${done}, +${addedQ} quality, +${addedC} crime`);
 }
 

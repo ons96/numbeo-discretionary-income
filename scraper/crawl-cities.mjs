@@ -6,8 +6,9 @@
 // Existing records in data/cities.json are reused when they are younger than
 // --max-age-days, so a weekly run only refetches what has gone stale.
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, mkdir } from "node:fs/promises";
 import { get } from "./lib/http.mjs";
+import { writeJsonAtomic } from "./lib/store.mjs";
 import { parseCityPage } from "./lib/parse.mjs";
 
 const BASE = "https://www.numbeo.com";
@@ -194,7 +195,7 @@ async function main() {
     for (const r of records) merged.set(r.key, r);
     const cities = [...merged.values()].sort((a, b) => String(a.key).localeCompare(String(b.key)));
     await mkdir("data", { recursive: true });
-    await writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), header: NICE, count: cities.length, cities }));
+    await writeJsonAtomic(OUT, { generatedAt: new Date().toISOString(), header: NICE, count: cities.length, cities });
     return cities.length;
   };
 

@@ -26,24 +26,30 @@ const substance = (obj) => {
 };
 
 /**
- * Write only when the content differs, so a day without news is not a commit.
- * Returns true when the file was rewritten.
+ * Write JSON via a sibling temp file, then rename it over the target. Rename is
+ * atomic within a directory, so a crash or a killed crawl mid-write leaves the
+ * previous file intact instead of a truncated one. Pass indent to pretty-print.
  */
-export async function writeIfChanged(path, obj) {
+export async function writeJsonAtomic(path, obj, indent) {
   await mkdir(path.replace(/\/[^/]+$/, ""), { recursive: true });
-  const prev = await readJson(path);
-  if (prev && substance(prev) === substance(obj)) return false;
-  // Write a sibling temp file, then rename it over the target. Rename is
-  // atomic within a directory, so a crash or a killed crawl mid-write leaves
-  // the previous data file intact instead of a truncated one.
   const tmp = `${path}.tmp-${process.pid}`;
   try {
-    await writeFile(tmp, JSON.stringify(obj));
+    await writeFile(tmp, JSON.stringify(obj, null, indent));
     await rename(tmp, path);
   } catch (err) {
     await unlink(tmp).catch(() => {});
     throw err;
   }
+}
+
+/**
+ * Write only when the content differs, so a day without news is not a commit.
+ * Returns true when the file was rewritten.
+ */
+export async function writeIfChanged(path, obj) {
+  const prev = await readJson(path);
+  if (prev && substance(prev) === substance(obj)) return false;
+  await writeJsonAtomic(path, obj);
   return true;
 }
 

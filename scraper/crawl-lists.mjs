@@ -3,8 +3,9 @@
 //
 //   node scraper/crawl-lists.mjs
 
-import { writeFile, mkdir } from "node:fs/promises";
+import { mkdir } from "node:fs/promises";
 import { get } from "./lib/http.mjs";
+import { writeJsonAtomic } from "./lib/store.mjs";
 import { parseCountries, parseCityList, parseRankings } from "./lib/parse.mjs";
 
 const BASE = "https://www.numbeo.com";
@@ -45,8 +46,8 @@ async function main() {
     countries: out,
     totalCities: total,
   };
-  await writeFile("data/lists.json", JSON.stringify(payload, null, 1));
-  await writeFile("data/indices.json", JSON.stringify({ generatedAt: new Date().toISOString(), cities: indices }, null, 1));
+  await writeJsonAtomic("data/lists.json", payload, 1);
+  await writeJsonAtomic("data/indices.json", { generatedAt: new Date().toISOString(), cities: indices }, 1);
   log(`wrote data/lists.json (${out.length} countries, ${total} cities) and data/indices.json`);
 
   for (const c of out.slice(0, 5)) log(`  ${c.name}: ${c.cities.length}`);

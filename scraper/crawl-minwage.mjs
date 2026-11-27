@@ -6,8 +6,9 @@
 // Source: https://api.agentdatahub.de (OECD + ILO), no API key, free for any use
 // with credit. Values are in local currency; build.mjs converts to USD via FX.
 
-import { writeFile, readFile, mkdir } from "node:fs/promises";
+import { readFile, mkdir } from "node:fs/promises";
 import { get } from "./lib/http.mjs";
+import { writeJsonAtomic } from "./lib/store.mjs";
 
 const API = "https://api.agentdatahub.de/api/v1/call/minimum-wage-by-country";
 
@@ -80,7 +81,7 @@ async function main() {
   }
 
   await mkdir("data", { recursive: true });
-  await writeFile("data/minwage.json", JSON.stringify({ generatedAt: new Date().toISOString(), count: records.length, countries: records }, null, 2));
+  await writeJsonAtomic("data/minwage.json", { generatedAt: new Date().toISOString(), count: records.length, countries: records }, 2);
   const ok = records.filter((r) => r.value != null).length;
   log(`wrote data/minwage.json: ${records.length} countries, ${ok} with a value`);
 }

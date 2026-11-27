@@ -5,7 +5,7 @@
 // allowed to be up to STALE_DAYS old before a failure turns the run red - a
 // month of numbeo saying "no" leaves the site exactly as it was.
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, rename, unlink, mkdir } from "node:fs/promises";
 
 /** Days of cached data we are happy to serve if refreshing fails. */
 export const STALE_DAYS = 45;
@@ -33,7 +33,17 @@ export async function writeIfChanged(path, obj) {
   await mkdir(path.replace(/\/[^/]+$/, ""), { recursive: true });
   const prev = await readJson(path);
   if (prev && substance(prev) === substance(obj)) return false;
-  await writeFile(path, JSON.stringify(obj));
+  // Write a sibling temp file, then rename it over the target. Rename is
+  // atomic within a directory, so a crash or a killed crawl mid-write leaves
+  // the previous data file intact instead of a truncated one.
+  const tmp = `${path}.tmp-${process.pid}`;
+  try {
+    await writeFile(tmp, JSON.stringify(obj));
+    await rename(tmp, path);
+  } catch (err) {
+    await unlink(tmp).catch(() => {});
+    throw err;
+  }
   return true;
 }
 

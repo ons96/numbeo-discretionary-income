@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T14:42:06.760Z",
+  "generatedAt": "2026-11-29T14:44:51.776Z",
   "count": 602,
-  "ranked": 397,
+  "ranked": 395,
   "cities": [
     {
       "name": "Port Moresby, Papua New Guinea",
@@ -30,8 +30,8 @@
     },
     {
       "name": "San Pedro Sula, Honduras",
-      "crimeIndex": 80.1,
-      "safetyIndex": 19.9
+      "crimeIndex": 79.9,
+      "safetyIndex": 20.1
     },
     {
       "name": "Port Elizabeth, South Africa",
@@ -435,8 +435,8 @@
     },
     {
       "name": "Montevideo, Uruguay",
-      "crimeIndex": 56.8,
-      "safetyIndex": 43.2
+      "crimeIndex": 57,
+      "safetyIndex": 43
     },
     {
       "name": "Jacksonville, FL, United States",
@@ -640,8 +640,8 @@
     },
     {
       "name": "Barcelona, Spain",
-      "crimeIndex": 51.9,
-      "safetyIndex": 48.1
+      "crimeIndex": 52,
+      "safetyIndex": 48
     },
     {
       "name": "Rawalpindi, Pakistan",
@@ -1135,8 +1135,8 @@
     },
     {
       "name": "Braga, Portugal",
-      "crimeIndex": 39.9,
-      "safetyIndex": 60.1
+      "crimeIndex": 40.4,
+      "safetyIndex": 59.6
     },
     {
       "name": "Chennai, India",
@@ -1280,8 +1280,8 @@
     },
     {
       "name": "Palma de Mallorca, Spain",
-      "crimeIndex": 36.9,
-      "safetyIndex": 63.1
+      "crimeIndex": 37.2,
+      "safetyIndex": 62.8
     },
     {
       "name": "Riga, Latvia",
@@ -1475,8 +1475,8 @@
     },
     {
       "name": "Lisbon, Portugal",
-      "crimeIndex": 33,
-      "safetyIndex": 67
+      "crimeIndex": 33.1,
+      "safetyIndex": 66.9
     },
     {
       "name": "Montreal, Canada",
@@ -1595,8 +1595,8 @@
     },
     {
       "name": "Madrid, Spain",
-      "crimeIndex": 29.6,
-      "safetyIndex": 70.4
+      "crimeIndex": 29.7,
+      "safetyIndex": 70.3
     },
     {
       "name": "Richmond Hill, Canada",
@@ -1710,8 +1710,8 @@
     },
     {
       "name": "Zaragoza (Saragossa), Spain",
-      "crimeIndex": 26.1,
-      "safetyIndex": 73.9
+      "crimeIndex": 26.4,
+      "safetyIndex": 73.6
     },
     {
       "name": "Shanghai, China",
@@ -1935,8 +1935,8 @@
     },
     {
       "name": "Muscat, Oman",
-      "crimeIndex": 19.1,
-      "safetyIndex": 80.9
+      "crimeIndex": 18.6,
+      "safetyIndex": 81.4
     },
     {
       "name": "Taipei, Taiwan",
@@ -1965,8 +1965,8 @@
     },
     {
       "name": "Ajman, United Arab Emirates",
-      "crimeIndex": 12.1,
-      "safetyIndex": 87.9
+      "crimeIndex": 12.2,
+      "safetyIndex": 87.8
     },
     {
       "name": "Abu Dhabi, United Arab Emirates",
@@ -2107,8 +2107,8 @@
     },
     {
       "name": "Bolzano-Bozen, Italy",
-      "crimeIndex": 27.8,
-      "safetyIndex": 72.2
+      "crimeIndex": 27.5,
+      "safetyIndex": 72.5
     },
     {
       "name": "Boulder, CO, United States",

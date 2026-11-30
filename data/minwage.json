@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T14:44:21.430Z",
-  "count": 121,
+  "generatedAt": "2026-11-30T17:35:34.488Z",
+  "count": 111,
   "countries": [
     {
       "country": "Albania",
@@ -9,7 +9,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Albania, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -21,7 +21,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Argentina, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -33,7 +33,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Armenia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -45,7 +45,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Australia, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -67,7 +67,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Azerbaijan, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -79,7 +79,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Bahrain, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -91,7 +91,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Bangladesh, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -103,7 +103,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Belarus, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -115,7 +115,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Belgium, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -127,7 +127,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Bolivia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -145,25 +145,13 @@
       "error": "no value"
     },
     {
-      "country": "Botswana",
-      "value": 1883.03,
-      "currency": "BWP",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "Botswana, statutory minimum wage per month (sectoral) (ILO)",
-      "basis": "aggregate",
-      "error": null
-    },
-    {
       "country": "Brazil",
       "value": 1518,
       "currency": "BRL",
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Brazil, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -175,7 +163,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Bulgaria, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -187,7 +175,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Cambodia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -199,7 +187,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Canada, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -221,7 +209,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Chile, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -233,7 +221,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "China, statutory minimum wage per month (regional) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -245,7 +233,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Colombia, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -257,7 +245,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Costa Rica, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -269,7 +257,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Croatia, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -281,7 +269,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Cyprus, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -313,7 +301,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Dominican Republic, statutory minimum wage per month (average of minimum wages based on establishment size) (ILO)",
       "basis": "national",
       "error": null
@@ -325,7 +313,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Ecuador, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -337,21 +325,9 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Egypt, statutory minimum wage per month (ILO)",
       "basis": "national",
-      "error": null
-    },
-    {
-      "country": "El Salvador",
-      "value": 365,
-      "currency": "USD",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "El Salvador, statutory minimum wage per month (sectoral (manufacturing)) (ILO)",
-      "basis": "aggregate",
       "error": null
     },
     {
@@ -361,7 +337,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Estonia, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -383,7 +359,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "France, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -395,7 +371,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Georgia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -407,20 +383,8 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Germany, statutory minimum wage per hour (OECD)",
-      "basis": "national",
-      "error": null
-    },
-    {
-      "country": "Ghana",
-      "value": 471.53,
-      "currency": "GHS",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "Ghana, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
     },
@@ -431,7 +395,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Greece, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -443,7 +407,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Guatemala, statutory minimum wage per month (sectoral (manufacturing)) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -467,7 +431,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Hungary, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -479,7 +443,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Iceland, statutory minimum wage per month (sectoral) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -491,7 +455,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "India, statutory minimum wage per month (national floor) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -503,7 +467,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Indonesia, statutory minimum wage per month (regional) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -515,7 +479,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Iran, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -527,7 +491,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Iraq, statutory minimum wage per month (occupational (unskilled workers)) (ILO)",
       "basis": "national",
       "error": null
@@ -539,7 +503,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Ireland, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -551,7 +515,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Israel, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -577,38 +541,16 @@
       "error": "HTTP 422"
     },
     {
-      "country": "Jamaica",
-      "value": 64950,
-      "currency": "JMD",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "Jamaica, statutory minimum wage per month (national floor) (ILO)",
-      "basis": "aggregate",
-      "error": null
-    },
-    {
       "country": "Japan",
       "value": 1071.5,
       "currency": "JPY",
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Japan, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
-    },
-    {
-      "country": "Jersey",
-      "value": null,
-      "currency": null,
-      "period": null,
-      "source": null,
-      "basis": "none",
-      "measure": null,
-      "error": "HTTP 422"
     },
     {
       "country": "Jordan",
@@ -617,7 +559,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Jordan, statutory minimum wage per month (national floor) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -629,7 +571,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Kazakhstan, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -641,7 +583,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Kenya, statutory minimum wage per month (occupational) (ILO)",
       "basis": "national",
       "error": null
@@ -663,7 +605,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Kuwait, statutory minimum wage per month (sectoral (private and oil sectors)) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -675,7 +617,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Kyrgyzstan, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -687,7 +629,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Latvia, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -699,7 +641,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Lebanon, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -711,7 +653,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Lithuania, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -723,7 +665,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Luxembourg, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -735,20 +677,10 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Malaysia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
-    },
-    {
-      "country": "Maldives",
-      "value": null,
-      "currency": null,
-      "period": null,
-      "source": null,
-      "basis": "none",
-      "measure": null,
-      "error": "HTTP 422"
     },
     {
       "country": "Malta",
@@ -757,20 +689,8 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Malta, statutory minimum wage per month (OECD)",
-      "basis": "national",
-      "error": null
-    },
-    {
-      "country": "Mauritius",
-      "value": 15000,
-      "currency": "MUR",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "Mauritius, statutory minimum wage per month (occupational (unskilled workers)) (ILO)",
       "basis": "national",
       "error": null
     },
@@ -781,7 +701,7 @@
       "period": "day",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Mexico, statutory minimum wage per day (OECD)",
       "basis": "national",
       "error": null
@@ -793,7 +713,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Moldova, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -805,7 +725,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Mongolia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -817,7 +737,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Montenegro, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -829,21 +749,9 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Morocco, statutory minimum wage per month (rate of the smig when smig/smag system) (ILO)",
       "basis": "national",
-      "error": null
-    },
-    {
-      "country": "Mozambique",
-      "value": 9497.5,
-      "currency": "MZN",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "Mozambique, statutory minimum wage per month (sectoral (manufacturing)) (ILO)",
-      "basis": "aggregate",
       "error": null
     },
     {
@@ -863,7 +771,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Nepal, statutory minimum wage per month (national floor) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -875,7 +783,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Netherlands, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -887,7 +795,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "New Zealand, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -899,7 +807,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Nigeria, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -911,7 +819,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "North Macedonia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -933,7 +841,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Oman, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -945,7 +853,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Pakistan, statutory minimum wage per month (occupational (unskilled workers)) (ILO)",
       "basis": "national",
       "error": null
@@ -957,7 +865,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Panama, statutory minimum wage per month (sectoral (manufacturing)) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -969,7 +877,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Paraguay, statutory minimum wage per month (national floor for adults) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -981,7 +889,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Peru, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -993,7 +901,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Philippines, statutory minimum wage per month (regional (lowest provincial rate in non-agriculture)) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -1005,7 +913,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Poland, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -1017,7 +925,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Portugal, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -1039,7 +947,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Qatar, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1051,7 +959,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Romania, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -1063,7 +971,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Russia, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -1075,7 +983,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Rwanda, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1087,7 +995,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Saudi Arabia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1099,7 +1007,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Serbia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1121,7 +1029,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Slovakia, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -1133,7 +1041,7 @@
       "period": "month",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Slovenia, statutory minimum wage per month (OECD)",
       "basis": "national",
       "error": null
@@ -1145,7 +1053,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "South Africa, statutory minimum wage per month (occupational) (ILO)",
       "basis": "national",
       "error": null
@@ -1157,7 +1065,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "South Korea, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -1169,7 +1077,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Spain, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -1181,7 +1089,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Sri Lanka, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1203,7 +1111,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Switzerland, statutory minimum wage per month (regional) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -1219,25 +1127,13 @@
       "error": "HTTP 422"
     },
     {
-      "country": "Tajikistan",
-      "value": 800,
-      "currency": "TJS",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
-      "measure": "Tajikistan, statutory minimum wage per month (ILO)",
-      "basis": "national",
-      "error": null
-    },
-    {
       "country": "Tanzania",
       "value": 150000,
       "currency": "TZS",
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Tanzania, statutory minimum wage per month (sectoral (manufacturing)) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -1249,22 +1145,10 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Thailand, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
-    },
-    {
-      "country": "Trinidad And Tobago",
-      "value": null,
-      "currency": null,
-      "period": null,
-      "effectivePeriod": null,
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": null,
-      "measure": null,
-      "basis": "none",
-      "error": "no value"
     },
     {
       "country": "Tunisia",
@@ -1273,7 +1157,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Tunisia, statutory minimum wage per month (rate of the smig when smig/smag system) (ILO)",
       "basis": "national",
       "error": null
@@ -1295,7 +1179,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Uganda, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1307,7 +1191,7 @@
       "period": "month",
       "effectivePeriod": "2026",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Ukraine, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1329,7 +1213,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "United Kingdom, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -1341,7 +1225,7 @@
       "period": "hour",
       "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "United States, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
@@ -1353,7 +1237,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Uruguay, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1365,7 +1249,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Uzbekistan, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1377,7 +1261,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Venezuela, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
@@ -1389,7 +1273,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Vietnam, statutory minimum wage per month (regional) (ILO)",
       "basis": "aggregate",
       "error": null
@@ -1401,7 +1285,7 @@
       "period": "month",
       "effectivePeriod": "2024",
       "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": "local currency",
+      "variant": null,
       "measure": "Zambia, statutory minimum wage per month (occupational (unskilled workers)) (ILO)",
       "basis": "national",
       "error": null

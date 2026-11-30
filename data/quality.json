@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T14:44:39.655Z",
-  "count": 564,
+  "generatedAt": "2026-11-30T17:35:46.947Z",
+  "count": 567,
   "ranked": 305,
   "cities": [
     {
@@ -6762,6 +6762,42 @@
     {
       "name": "Sousse, Tunisia",
       "qualityOfLifeIndex": 125.61,
+      "safetyIndex": null,
+      "purchasingPowerIndex": null,
+      "healthCareIndex": null,
+      "costOfLivingIndex": null,
+      "trafficIndex": null,
+      "pollutionIndex": null,
+      "climateIndex": null,
+      "backfilled": true
+    },
+    {
+      "name": "Cali, Colombia",
+      "qualityOfLifeIndex": 130.94,
+      "safetyIndex": null,
+      "purchasingPowerIndex": null,
+      "healthCareIndex": null,
+      "costOfLivingIndex": null,
+      "trafficIndex": null,
+      "pollutionIndex": null,
+      "climateIndex": null,
+      "backfilled": true
+    },
+    {
+      "name": "Denton, TX, United States",
+      "qualityOfLifeIndex": 217.64,
+      "safetyIndex": null,
+      "purchasingPowerIndex": null,
+      "healthCareIndex": null,
+      "costOfLivingIndex": null,
+      "trafficIndex": null,
+      "pollutionIndex": null,
+      "climateIndex": null,
+      "backfilled": true
+    },
+    {
+      "name": "Rockville, MD, United States",
+      "qualityOfLifeIndex": 234.91,
       "safetyIndex": null,
       "purchasingPowerIndex": null,
       "healthCareIndex": null,

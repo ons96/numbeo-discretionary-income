@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T05:46:15.347Z",
-  "count": 111,
+  "generatedAt": "2026-12-04T06:23:15.958Z",
+  "count": 109,
   "countries": [
     {
       "country": "Albania",
@@ -117,18 +117,6 @@
       "source": "OECD; International Labour Organization (ILOSTAT)",
       "variant": null,
       "measure": "Belgium, statutory minimum wage per month (OECD)",
-      "basis": "national",
-      "error": null
-    },
-    {
-      "country": "Bolivia",
-      "value": 2500,
-      "currency": "BOB",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": null,
-      "measure": "Bolivia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
     },
@@ -522,16 +510,6 @@
     },
     {
       "country": "Italy",
-      "value": null,
-      "currency": null,
-      "period": null,
-      "source": null,
-      "basis": "none",
-      "measure": null,
-      "error": "HTTP 422"
-    },
-    {
-      "country": "Ivory Coast",
       "value": null,
       "currency": null,
       "period": null,
@@ -1117,6 +1095,18 @@
       "error": null
     },
     {
+      "country": "Syria",
+      "value": 14760,
+      "currency": "SYP",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Syria, statutory minimum wage per month (ILO)",
+      "basis": "national",
+      "error": null
+    },
+    {
       "country": "Taiwan",
       "value": null,
       "currency": null,
@@ -1276,18 +1266,6 @@
       "variant": null,
       "measure": "Vietnam, statutory minimum wage per month (regional) (ILO)",
       "basis": "aggregate",
-      "error": null
-    },
-    {
-      "country": "Zambia",
-      "value": 1300,
-      "currency": "ZMW",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": null,
-      "measure": "Zambia, statutory minimum wage per month (occupational (unskilled workers)) (ILO)",
-      "basis": "national",
       "error": null
     },
     {

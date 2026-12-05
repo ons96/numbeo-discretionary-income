@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T06:23:15.958Z",
-  "count": 109,
+  "generatedAt": "2026-12-05T14:44:45.787Z",
+  "count": 108,
   "countries": [
     {
       "country": "Albania",
@@ -1092,18 +1092,6 @@
       "variant": null,
       "measure": "Switzerland, statutory minimum wage per month (regional) (ILO)",
       "basis": "aggregate",
-      "error": null
-    },
-    {
-      "country": "Syria",
-      "value": 14760,
-      "currency": "SYP",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": null,
-      "measure": "Syria, statutory minimum wage per month (ILO)",
-      "basis": "national",
       "error": null
     },
     {

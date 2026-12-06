@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T14:44:45.787Z",
-  "count": 108,
+  "generatedAt": "2026-12-06T14:44:07.086Z",
+  "count": 107,
   "countries": [
     {
       "country": "Albania",
@@ -775,18 +775,6 @@
       "source": "OECD; International Labour Organization (ILOSTAT)",
       "variant": null,
       "measure": "New Zealand, statutory minimum wage per hour (OECD)",
-      "basis": "national",
-      "error": null
-    },
-    {
-      "country": "Nigeria",
-      "value": 65000,
-      "currency": "NGN",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": null,
-      "measure": "Nigeria, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
     },

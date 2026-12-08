@@ -59,6 +59,11 @@ jobs:
         with:
           node-version: 22
 
+      - name: Unit tests (atomic writer)
+        # A crawl killed mid-write must leave the previous data file readable.
+        # This is the check for that promise; it is two seconds of node:test.
+        run: node --test scraper/lib/store.test.mjs
+
       - name: Prices by city (salary + the four rents)
         run: |
           hours=20; [ "${{ inputs.force }}" = "true" ] && hours=0

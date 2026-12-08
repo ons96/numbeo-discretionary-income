@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T00:29:49.953Z",
-  "count": 606,
-  "ranked": 392,
+  "generatedAt": "2026-12-08T04:57:30.243Z",
+  "count": 608,
+  "ranked": 386,
   "cities": [
     {
       "name": "Port Moresby, Papua New Guinea",
@@ -105,8 +105,8 @@
     },
     {
       "name": "Saint Louis, MO, United States",
-      "crimeIndex": 70.3,
-      "safetyIndex": 29.7
+      "crimeIndex": 70.5,
+      "safetyIndex": 29.5
     },
     {
       "name": "Lima, Peru",
@@ -150,8 +150,8 @@
     },
     {
       "name": "Marseille, France",
-      "crimeIndex": 67.1,
-      "safetyIndex": 32.9
+      "crimeIndex": 67.2,
+      "safetyIndex": 32.8
     },
     {
       "name": "Santo Domingo, Dominican Republic",
@@ -410,8 +410,8 @@
     },
     {
       "name": "Paris, France",
-      "crimeIndex": 58.1,
-      "safetyIndex": 41.9
+      "crimeIndex": 58.2,
+      "safetyIndex": 41.8
     },
     {
       "name": "Rennes, France",
@@ -605,8 +605,8 @@
     },
     {
       "name": "Baghdad, Iraq",
-      "crimeIndex": 53.2,
-      "safetyIndex": 46.8
+      "crimeIndex": 53.5,
+      "safetyIndex": 46.5
     },
     {
       "name": "Nottingham, United Kingdom",
@@ -615,8 +615,8 @@
     },
     {
       "name": "Almaty, Kazakhstan",
-      "crimeIndex": 52.8,
-      "safetyIndex": 47.2
+      "crimeIndex": 52.7,
+      "safetyIndex": 47.3
     },
     {
       "name": "Jakarta, Indonesia",
@@ -625,8 +625,8 @@
     },
     {
       "name": "Nanaimo, BC, Canada",
-      "crimeIndex": 52.5,
-      "safetyIndex": 47.5
+      "crimeIndex": 52.2,
+      "safetyIndex": 47.8
     },
     {
       "name": "Turin, Italy",
@@ -655,8 +655,8 @@
     },
     {
       "name": "Brescia, Italy",
-      "crimeIndex": 51.6,
-      "safetyIndex": 48.4
+      "crimeIndex": 51.9,
+      "safetyIndex": 48.1
     },
     {
       "name": "Dallas, TX, United States",
@@ -685,8 +685,8 @@
     },
     {
       "name": "San Miguel de Allende, Mexico",
-      "crimeIndex": 50,
-      "safetyIndex": 50
+      "crimeIndex": 49.8,
+      "safetyIndex": 50.2
     },
     {
       "name": "Bordeaux, France",
@@ -695,8 +695,8 @@
     },
     {
       "name": "Toulouse, France",
-      "crimeIndex": 49.8,
-      "safetyIndex": 50.2
+      "crimeIndex": 49.6,
+      "safetyIndex": 50.4
     },
     {
       "name": "San Antonio, TX, United States",
@@ -790,8 +790,8 @@
     },
     {
       "name": "Belfast, United Kingdom",
-      "crimeIndex": 48.6,
-      "safetyIndex": 51.4
+      "crimeIndex": 48.8,
+      "safetyIndex": 51.2
     },
     {
       "name": "Tunis, Tunisia",
@@ -815,8 +815,8 @@
     },
     {
       "name": "Denver, CO, United States",
-      "crimeIndex": 47.8,
-      "safetyIndex": 52.2
+      "crimeIndex": 48.1,
+      "safetyIndex": 51.9
     },
     {
       "name": "Newcastle, Australia",
@@ -855,8 +855,8 @@
     },
     {
       "name": "Rome, Italy",
-      "crimeIndex": 47.1,
-      "safetyIndex": 52.9
+      "crimeIndex": 47,
+      "safetyIndex": 53
     },
     {
       "name": "Liverpool, United Kingdom",
@@ -910,8 +910,8 @@
     },
     {
       "name": "Constanta, Romania",
-      "crimeIndex": 46.1,
-      "safetyIndex": 53.9
+      "crimeIndex": 46.4,
+      "safetyIndex": 53.6
     },
     {
       "name": "Skopje, North Macedonia",
@@ -1080,8 +1080,8 @@
     },
     {
       "name": "Hyderabad, India",
-      "crimeIndex": 42.5,
-      "safetyIndex": 57.5
+      "crimeIndex": 42.6,
+      "safetyIndex": 57.4
     },
     {
       "name": "Sheffield, United Kingdom",
@@ -1110,8 +1110,8 @@
     },
     {
       "name": "Chisinau, Moldova",
-      "crimeIndex": 41.4,
-      "safetyIndex": 58.6
+      "crimeIndex": 41.2,
+      "safetyIndex": 58.8
     },
     {
       "name": "Pune, India",
@@ -1125,8 +1125,8 @@
     },
     {
       "name": "Hamburg, Germany",
-      "crimeIndex": 40.5,
-      "safetyIndex": 59.5
+      "crimeIndex": 40.6,
+      "safetyIndex": 59.4
     },
     {
       "name": "Strasbourg, France",
@@ -1150,8 +1150,8 @@
     },
     {
       "name": "Boston, MA, United States",
-      "crimeIndex": 40.2,
-      "safetyIndex": 59.8
+      "crimeIndex": 39.9,
+      "safetyIndex": 60.1
     },
     {
       "name": "Limassol, Cyprus",
@@ -1165,8 +1165,8 @@
     },
     {
       "name": "Halifax, Canada",
-      "crimeIndex": 39.8,
-      "safetyIndex": 60.2
+      "crimeIndex": 39.6,
+      "safetyIndex": 60.4
     },
     {
       "name": "Cardiff, United Kingdom",
@@ -1220,13 +1220,13 @@
     },
     {
       "name": "Victoria, Canada",
-      "crimeIndex": 39,
-      "safetyIndex": 61
+      "crimeIndex": 38.8,
+      "safetyIndex": 61.2
     },
     {
       "name": "Valencia, Spain",
-      "crimeIndex": 38.9,
-      "safetyIndex": 61.1
+      "crimeIndex": 39,
+      "safetyIndex": 61
     },
     {
       "name": "Brisbane, Australia",
@@ -1255,8 +1255,8 @@
     },
     {
       "name": "Boise, ID, United States",
-      "crimeIndex": 37.7,
-      "safetyIndex": 62.3
+      "crimeIndex": 37.5,
+      "safetyIndex": 62.5
     },
     {
       "name": "Lodz, Poland",
@@ -1280,8 +1280,8 @@
     },
     {
       "name": "Palma de Mallorca, Spain",
-      "crimeIndex": 36.5,
-      "safetyIndex": 63.5
+      "crimeIndex": 36.8,
+      "safetyIndex": 63.2
     },
     {
       "name": "Riga, Latvia",
@@ -1305,8 +1305,8 @@
     },
     {
       "name": "Seville (Sevilla), Spain",
-      "crimeIndex": 36.6,
-      "safetyIndex": 63.4
+      "crimeIndex": 36.8,
+      "safetyIndex": 63.2
     },
     {
       "name": "Cork, Ireland",
@@ -1485,8 +1485,8 @@
     },
     {
       "name": "Osaka, Japan",
-      "crimeIndex": 32.8,
-      "safetyIndex": 67.2
+      "crimeIndex": 32.5,
+      "safetyIndex": 67.5
     },
     {
       "name": "Nicosia, Cyprus",
@@ -1505,8 +1505,8 @@
     },
     {
       "name": "Malaga, Spain",
-      "crimeIndex": 31.6,
-      "safetyIndex": 68.4
+      "crimeIndex": 31.8,
+      "safetyIndex": 68.2
     },
     {
       "name": "Lund, Sweden",
@@ -1560,8 +1560,8 @@
     },
     {
       "name": "Split, Croatia",
-      "crimeIndex": 30.2,
-      "safetyIndex": 69.8
+      "crimeIndex": 30.1,
+      "safetyIndex": 69.9
     },
     {
       "name": "Amsterdam, Netherlands",
@@ -1635,8 +1635,8 @@
     },
     {
       "name": "Luxembourg, Luxembourg",
-      "crimeIndex": 28.7,
-      "safetyIndex": 71.3
+      "crimeIndex": 28.9,
+      "safetyIndex": 71.1
     },
     {
       "name": "Burlington, Canada",
@@ -1650,8 +1650,8 @@
     },
     {
       "name": "Canberra, Australia",
-      "crimeIndex": 28.4,
-      "safetyIndex": 71.6
+      "crimeIndex": 28.5,
+      "safetyIndex": 71.5
     },
     {
       "name": "Bucharest, Romania",
@@ -1745,8 +1745,8 @@
     },
     {
       "name": "Warsaw, Poland",
-      "crimeIndex": 25.5,
-      "safetyIndex": 74.5
+      "crimeIndex": 25.4,
+      "safetyIndex": 74.6
     },
     {
       "name": "Gent, Belgium",
@@ -1820,8 +1820,8 @@
     },
     {
       "name": "Zurich, Switzerland",
-      "crimeIndex": 24.4,
-      "safetyIndex": 75.6
+      "crimeIndex": 24.5,
+      "safetyIndex": 75.5
     },
     {
       "name": "Shenzhen, China",
@@ -1930,8 +1930,8 @@
     },
     {
       "name": "The Hague (Den Haag), Netherlands",
-      "crimeIndex": 20.7,
-      "safetyIndex": 79.3
+      "crimeIndex": 20.6,
+      "safetyIndex": 79.4
     },
     {
       "name": "Muscat, Oman",
@@ -1960,18 +1960,18 @@
     },
     {
       "name": "Ras al-Khaimah, United Arab Emirates",
-      "crimeIndex": 14.7,
-      "safetyIndex": 85.3
+      "crimeIndex": 13.9,
+      "safetyIndex": 86.1
     },
     {
       "name": "Ajman, United Arab Emirates",
-      "crimeIndex": 15.7,
-      "safetyIndex": 84.3
+      "crimeIndex": 10.6,
+      "safetyIndex": 89.4
     },
     {
       "name": "Abu Dhabi, United Arab Emirates",
-      "crimeIndex": 11.3,
-      "safetyIndex": 88.7
+      "crimeIndex": 12.3,
+      "safetyIndex": 87.7
     },
     {
       "name": "Aachen, Germany",
@@ -3239,6 +3239,17 @@
       "name": "Algiers, Algeria",
       "crimeIndex": 50.6,
       "safetyIndex": 49.4
+    },
+    {
+      "name": "Makati, Philippines",
+      "crimeIndex": 37.7,
+      "safetyIndex": 62.3
+    },
+    {
+      "name": "Beersheba, Israel",
+      "crimeIndex": 45.14,
+      "safetyIndex": 54.86,
+      "backfilled": true
     }
   ]
 }

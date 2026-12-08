@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:29:37.500Z",
-  "count": 567,
+  "generatedAt": "2026-12-08T04:57:29.886Z",
+  "count": 568,
   "ranked": 305,
   "cities": [
     {
@@ -6798,6 +6798,18 @@
     {
       "name": "Rockville, MD, United States",
       "qualityOfLifeIndex": 234.91,
+      "safetyIndex": null,
+      "purchasingPowerIndex": null,
+      "healthCareIndex": null,
+      "costOfLivingIndex": null,
+      "trafficIndex": null,
+      "pollutionIndex": null,
+      "climateIndex": null,
+      "backfilled": true
+    },
+    {
+      "name": "Beersheba, Israel",
+      "qualityOfLifeIndex": 182.31,
       "safetyIndex": null,
       "purchasingPowerIndex": null,
       "healthCareIndex": null,

@@ -1,0 +1,28 @@
+name: Smoke
+
+# Checks the live site, not the build. The publish workflow already guards the
+# payload before deploy; this catches what breaks afterwards: an upstream that
+# changed, a failed deploy, an empty crawl shipped to gh-pages.
+#
+# Schedule only. It does not gate merges, and it must not: a red smoke on a
+# branch you are mid-change on is noise.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smoke
+  cancel-in-progress: true
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live smoke
+        run: bash scripts/smoke.sh

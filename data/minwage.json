@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T23:23:08.936Z",
-  "count": 107,
+  "generatedAt": "2026-12-16T01:34:09.731Z",
+  "count": 113,
   "countries": [
     {
       "country": "Albania",
@@ -12,6 +12,18 @@
       "variant": null,
       "measure": "Albania, statutory minimum wage per month (ILO)",
       "basis": "national",
+      "error": null
+    },
+    {
+      "country": "Angola",
+      "value": 70000,
+      "currency": "AOA",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Angola, statutory minimum wage per month (national floor) (ILO)",
+      "basis": "aggregate",
       "error": null
     },
     {
@@ -131,6 +143,18 @@
       "measure": null,
       "basis": "none",
       "error": "no value"
+    },
+    {
+      "country": "Botswana",
+      "value": 1883.03,
+      "currency": "BWP",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Botswana, statutory minimum wage per month (sectoral) (ILO)",
+      "basis": "aggregate",
+      "error": null
     },
     {
       "country": "Brazil",
@@ -377,6 +401,18 @@
       "error": null
     },
     {
+      "country": "Ghana",
+      "value": 471.53,
+      "currency": "GHS",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Ghana, statutory minimum wage per month (ILO)",
+      "basis": "national",
+      "error": null
+    },
+    {
       "country": "Greece",
       "value": 1012.09,
       "currency": "EUR",
@@ -519,6 +555,28 @@
       "error": "HTTP 422"
     },
     {
+      "country": "Ivory Coast",
+      "value": null,
+      "currency": null,
+      "period": null,
+      "source": null,
+      "basis": "none",
+      "measure": null,
+      "error": "HTTP 422"
+    },
+    {
+      "country": "Jamaica",
+      "value": 64950,
+      "currency": "JMD",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Jamaica, statutory minimum wage per month (national floor) (ILO)",
+      "basis": "aggregate",
+      "error": null
+    },
+    {
       "country": "Japan",
       "value": 1071.5,
       "currency": "JPY",
@@ -529,6 +587,16 @@
       "measure": "Japan, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
+    },
+    {
+      "country": "Jersey",
+      "value": null,
+      "currency": null,
+      "period": null,
+      "source": null,
+      "basis": "none",
+      "measure": null,
+      "error": "HTTP 422"
     },
     {
       "country": "Jordan",

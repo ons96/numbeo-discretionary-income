@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T11:10:06.701Z",
-  "count": 114,
+  "generatedAt": "2026-12-21T13:33:18.279Z",
+  "count": 113,
   "countries": [
     {
       "country": "Albania",
@@ -1007,18 +1007,6 @@
       "source": "OECD; International Labour Organization (ILOSTAT)",
       "variant": null,
       "measure": "Russia, statutory minimum wage per month (OECD)",
-      "basis": "national",
-      "error": null
-    },
-    {
-      "country": "Rwanda",
-      "value": 2600,
-      "currency": "RWF",
-      "period": "month",
-      "effectivePeriod": "2024",
-      "source": "OECD; International Labour Organization (ILOSTAT)",
-      "variant": null,
-      "measure": "Rwanda, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
     },

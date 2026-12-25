@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T12:51:13.641Z",
-  "count": 115,
+  "generatedAt": "2026-12-25T12:39:26.149Z",
+  "count": 114,
   "countries": [
     {
       "country": "Albania",
@@ -693,26 +693,16 @@
       "error": null
     },
     {
-      "country": "Libya",
-      "value": 1000,
-      "currency": "LYD",
-      "period": "month",
-      "effectivePeriod": "2024",
+      "country": "Lithuania",
+      "value": 6.35,
+      "currency": "EUR",
+      "period": "hour",
+      "effectivePeriod": "2025",
       "source": "OECD; International Labour Organization (ILOSTAT)",
       "variant": null,
-      "measure": "Libya, statutory minimum wage per month (ILO)",
+      "measure": "Lithuania, statutory minimum wage per hour (OECD)",
       "basis": "national",
       "error": null
-    },
-    {
-      "country": "Lithuania",
-      "value": null,
-      "currency": null,
-      "period": null,
-      "source": null,
-      "basis": "none",
-      "measure": null,
-      "error": "rate limited, retry after 40263s, then reader: HTTP 402"
     },
     {
       "country": "Luxembourg",
@@ -722,7 +712,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40261s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40963s, then reader: HTTP 402"
     },
     {
       "country": "Malaysia",
@@ -732,7 +722,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40259s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40961s, then reader: HTTP 402"
     },
     {
       "country": "Malta",
@@ -742,7 +732,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40253s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40958s, then reader: HTTP 402"
     },
     {
       "country": "Mexico",
@@ -752,7 +742,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40252s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40956s, then reader: HTTP 402"
     },
     {
       "country": "Moldova",
@@ -762,7 +752,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40249s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40953s, then reader: HTTP 402"
     },
     {
       "country": "Mongolia",
@@ -772,7 +762,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40247s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40951s, then reader: HTTP 402"
     },
     {
       "country": "Montenegro",
@@ -782,7 +772,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40245s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40948s, then reader: HTTP 402"
     },
     {
       "country": "Morocco",
@@ -792,7 +782,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40242s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40946s, then reader: HTTP 402"
     },
     {
       "country": "Namibia",
@@ -802,7 +792,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40240s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40944s, then reader: HTTP 402"
     },
     {
       "country": "Nepal",
@@ -812,7 +802,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40237s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40941s, then reader: HTTP 402"
     },
     {
       "country": "Netherlands",
@@ -822,7 +812,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40235s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40938s, then reader: HTTP 402"
     },
     {
       "country": "New Zealand",
@@ -832,7 +822,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40233s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40937s, then reader: HTTP 402"
     },
     {
       "country": "North Macedonia",
@@ -842,7 +832,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40230s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40934s, then reader: HTTP 402"
     },
     {
       "country": "Norway",
@@ -852,7 +842,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40224s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40932s, then reader: HTTP 402"
     },
     {
       "country": "Oman",
@@ -862,7 +852,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40222s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40929s, then reader: HTTP 402"
     },
     {
       "country": "Pakistan",
@@ -872,7 +862,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40219s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40927s, then reader: HTTP 402"
     },
     {
       "country": "Panama",
@@ -882,7 +872,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40217s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40925s, then reader: HTTP 402"
     },
     {
       "country": "Paraguay",
@@ -892,7 +882,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40214s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40922s, then reader: HTTP 402"
     },
     {
       "country": "Peru",
@@ -902,7 +892,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40212s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40920s, then reader: HTTP 402"
     },
     {
       "country": "Philippines",
@@ -912,7 +902,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40210s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40917s, then reader: HTTP 402"
     },
     {
       "country": "Poland",
@@ -922,7 +912,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40207s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40915s, then reader: HTTP 402"
     },
     {
       "country": "Portugal",
@@ -932,7 +922,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40205s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40913s, then reader: HTTP 402"
     },
     {
       "country": "Puerto Rico",
@@ -942,7 +932,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40203s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40910s, then reader: HTTP 402"
     },
     {
       "country": "Qatar",
@@ -952,7 +942,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40199s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40908s, then reader: HTTP 402"
     },
     {
       "country": "Romania",
@@ -962,7 +952,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40198s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40905s, then reader: HTTP 402"
     },
     {
       "country": "Russia",
@@ -972,7 +962,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40195s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40903s, then reader: HTTP 402"
     },
     {
       "country": "Saudi Arabia",
@@ -982,7 +972,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40193s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40901s, then reader: HTTP 402"
     },
     {
       "country": "Serbia",
@@ -992,7 +982,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40191s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40898s, then reader: HTTP 402"
     },
     {
       "country": "Singapore",
@@ -1002,7 +992,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40188s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40896s, then reader: HTTP 402"
     },
     {
       "country": "Slovakia",
@@ -1012,7 +1002,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40186s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40893s, then reader: HTTP 402"
     },
     {
       "country": "Slovenia",
@@ -1022,7 +1012,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40183s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40891s, then reader: HTTP 402"
     },
     {
       "country": "South Africa",
@@ -1032,7 +1022,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40181s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40889s, then reader: HTTP 402"
     },
     {
       "country": "South Korea",
@@ -1042,7 +1032,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40178s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40886s, then reader: HTTP 402"
     },
     {
       "country": "Spain",
@@ -1052,7 +1042,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40176s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40884s, then reader: HTTP 402"
     },
     {
       "country": "Sri Lanka",
@@ -1062,7 +1052,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40174s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40881s, then reader: HTTP 402"
     },
     {
       "country": "Sweden",
@@ -1072,7 +1062,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40171s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40879s, then reader: HTTP 402"
     },
     {
       "country": "Switzerland",
@@ -1082,7 +1072,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40169s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40877s, then reader: HTTP 402"
     },
     {
       "country": "Syria",
@@ -1092,7 +1082,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40167s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40874s, then reader: HTTP 402"
     },
     {
       "country": "Taiwan",
@@ -1102,7 +1092,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40164s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40872s, then reader: HTTP 402"
     },
     {
       "country": "Tajikistan",
@@ -1112,7 +1102,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40162s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40869s, then reader: HTTP 402"
     },
     {
       "country": "Tanzania",
@@ -1122,7 +1112,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40159s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40867s, then reader: HTTP 402"
     },
     {
       "country": "Thailand",
@@ -1132,7 +1122,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40157s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40865s, then reader: HTTP 402"
     },
     {
       "country": "Tunisia",
@@ -1142,7 +1132,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40154s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40862s, then reader: HTTP 402"
     },
     {
       "country": "Turkey",
@@ -1152,7 +1142,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40152s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40860s, then reader: HTTP 402"
     },
     {
       "country": "Uganda",
@@ -1162,7 +1152,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40149s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40857s, then reader: HTTP 402"
     },
     {
       "country": "Ukraine",
@@ -1172,7 +1162,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40147s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40855s, then reader: HTTP 402"
     },
     {
       "country": "United Arab Emirates",
@@ -1182,7 +1172,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40145s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40853s, then reader: HTTP 402"
     },
     {
       "country": "United Kingdom",
@@ -1192,7 +1182,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40143s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40850s, then reader: HTTP 402"
     },
     {
       "country": "United States",
@@ -1202,7 +1192,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40140s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40848s, then reader: HTTP 402"
     },
     {
       "country": "Uruguay",
@@ -1212,7 +1202,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40138s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40845s, then reader: HTTP 402"
     },
     {
       "country": "Uzbekistan",
@@ -1222,7 +1212,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40135s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40843s, then reader: HTTP 402"
     },
     {
       "country": "Venezuela",
@@ -1232,7 +1222,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40133s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40841s, then reader: HTTP 402"
     },
     {
       "country": "Vietnam",
@@ -1242,7 +1232,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40131s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40838s, then reader: HTTP 402"
     },
     {
       "country": "Zimbabwe",
@@ -1252,7 +1242,7 @@
       "source": null,
       "basis": "none",
       "measure": null,
-      "error": "rate limited, retry after 40128s, then reader: HTTP 402"
+      "error": "rate limited, retry after 40836s, then reader: HTTP 402"
     }
   ]
 }

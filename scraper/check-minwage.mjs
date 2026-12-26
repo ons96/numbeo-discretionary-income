@@ -24,6 +24,7 @@ const fail = (msg) => problems.push(msg);
 const minwage = await readJson("data/minwage.json", { countries: [] });
 const cities = await readJson("data/cities.json", { cities: [] });
 const site = await readJson("site/data.json", { cities: [], columns: [] });
+const subnat = await readJson("data/minwage-subnational.json", { countries: {} });
 
 const rows = new Map((minwage.countries || []).map((r) => [r.country, r]));
 
@@ -62,7 +63,8 @@ for (const c of cities.cities || []) {
   if (!scoped && c.minWage) fail(`Switzerland/${c.city}: wage with no Swiss statutory rate behind it`);
 }
 
-// 4. Site payload: country-scope rows must trace to a national row. Only
+// 4. Site payload: country-scope rows must trace to a national row, or to a
+//    hand-maintained subnational default (the US federal floor). Only
 //    meaningful when the payload is at least as new as cities.json - the crawl
 //    job rebuilds the data but not the site, so a stale payload here would
 //    report yesterday's values, and a country that just turned aggregate would
@@ -82,8 +84,11 @@ if (site.columns?.length && siteFresh) {
     const scope = r[i.minWageScope];
     const monthly = r[i.minWageMonthlyUsd];
     if (monthly == null) continue;
-    if (scope === "country" && basisOf(rows.get(r[i.country])) !== "national") {
-      fail(`site: ${r[i.city]}, ${r[i.country]} shows a country-scope wage from an aggregate row`);
+    const row = rows.get(r[i.country]);
+    const sub = subnat.countries?.[r[i.country]];
+    const subDefault = typeof sub?.default === "number" && Number.isFinite(sub.default) && sub.default > 0;
+    if (scope === "country" && basisOf(row) !== "national" && !subDefault) {
+      fail(`site: ${r[i.city]}, ${r[i.country]} shows a country-scope wage from a ${basisOf(row)} row and no subnational default`);
     }
   }
 } else if (site.columns?.length) {
@@ -93,7 +98,6 @@ if (site.columns?.length && siteFresh) {
 // 5. The subnational file is hand-maintained, so it rots silently. Validate its
 //    shape, catch a mapping that points at a region nobody defined, and treat a
 //    rate that has not been re-effective for two years as an error.
-const subnat = await readJson("data/minwage-subnational.json", { countries: {} });
 const thisYear = new Date().getUTCFullYear();
 const warnings = [];
 for (const [country, block] of Object.entries(subnat.countries || {})) {
@@ -108,6 +112,9 @@ for (const [country, block] of Object.entries(subnat.countries || {})) {
   const cities = { ...(block.cities || {}), ...(block.cityRates || {}) };
   for (const [city, region] of Object.entries(block.cityRegion || {})) {
     if (regions[region] == null) fail(`${where}: city "${city}" maps to region "${region}" that has no rate`);
+  }
+  if (block.default != null && (typeof block.default !== "number" || !Number.isFinite(block.default) || block.default <= 0)) {
+    fail(`${where}: default has a non-positive rate`);
   }
   for (const [city, value] of Object.entries(cities)) {
     if (typeof value !== "number" || !Number.isFinite(value) || value <= 0) fail(`${where}: city "${city}" has a non-positive rate`);

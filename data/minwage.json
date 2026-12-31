@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T13:11:26.782Z",
-  "count": 114,
+  "generatedAt": "2026-12-31T13:31:02.885Z",
+  "count": 116,
   "countries": [
     {
       "country": "Albania",
@@ -340,6 +340,18 @@
       "variant": null,
       "measure": "Egypt, statutory minimum wage per month (ILO)",
       "basis": "national",
+      "error": null
+    },
+    {
+      "country": "El Salvador",
+      "value": 365,
+      "currency": "USD",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "El Salvador, statutory minimum wage per month (sectoral (manufacturing)) (ILO)",
+      "basis": "aggregate",
       "error": null
     },
     {
@@ -737,6 +749,18 @@
       "source": "OECD; International Labour Organization (ILOSTAT)",
       "variant": null,
       "measure": "Malta, statutory minimum wage per month (OECD)",
+      "basis": "national",
+      "error": null
+    },
+    {
+      "country": "Mauritius",
+      "value": 15000,
+      "currency": "MUR",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Mauritius, statutory minimum wage per month (occupational (unskilled workers)) (ILO)",
       "basis": "national",
       "error": null
     },

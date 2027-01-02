@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T13:59:46.455Z",
-  "count": 116,
+  "generatedAt": "2027-01-02T12:40:45.115Z",
+  "count": 118,
   "countries": [
     {
       "country": "Albania",
@@ -129,6 +129,28 @@
       "source": "OECD; International Labour Organization (ILOSTAT)",
       "variant": null,
       "measure": "Belgium, statutory minimum wage per month (OECD)",
+      "basis": "national",
+      "error": null
+    },
+    {
+      "country": "Bermuda",
+      "value": null,
+      "currency": null,
+      "period": null,
+      "source": null,
+      "basis": "none",
+      "measure": null,
+      "error": "HTTP 422"
+    },
+    {
+      "country": "Bolivia",
+      "value": 2500,
+      "currency": "BOB",
+      "period": "month",
+      "effectivePeriod": "2024",
+      "source": "OECD; International Labour Organization (ILOSTAT)",
+      "variant": null,
+      "measure": "Bolivia, statutory minimum wage per month (ILO)",
       "basis": "national",
       "error": null
     },
